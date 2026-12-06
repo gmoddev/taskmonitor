@@ -1,0 +1,6 @@
+/target/
+/artifacts/
+*.pdb
+*.csv
+*.bmp
+__pycache__/
